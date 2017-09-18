@@ -1,3 +1,4 @@
+
 * Get
 * Put
 * Post
@@ -5,3 +6,7 @@
 * create
 * Update
 * Read
+
+***
+# Example
+`({Name:Nakache,Surname:Thomas,Pseudo:Zouclar})`
